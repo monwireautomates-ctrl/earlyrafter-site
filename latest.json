@@ -1,59 +1,59 @@
 {
-  "period": "17\u201323 Nov 2026",
-  "total_pools": 73,
-  "pool_only_count": 27,
-  "pools_without_fence_in_da": 68,
+  "period": "24\u201330 Nov 2026",
+  "total_pools": 56,
+  "pool_only_count": 29,
+  "pools_without_fence_in_da": 53,
   "by_region": [
     {
       "name": "Sydney",
-      "count": 27
+      "count": 19
     },
     {
       "name": "North Coast",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Hunter",
-      "count": 11
-    },
-    {
-      "name": "South Coast & Illawarra",
-      "count": 9
+      "count": 8
     },
     {
       "name": "Regional Inland",
       "count": 8
     },
     {
-      "name": "Central Coast",
+      "name": "South Coast & Illawarra",
       "count": 4
+    },
+    {
+      "name": "Central Coast",
+      "count": 2
     }
   ],
   "top_pool_only": [
     {
-      "suburb": "Strathfield",
-      "council": "Strathfield Municipal Council",
-      "cost": 3177360
+      "suburb": "Willow Vale",
+      "council": "The Council of the Municipality of Kiama",
+      "cost": 280000
     },
     {
-      "suburb": "Gables",
-      "council": "The Hills Shire Council",
-      "cost": 980000
+      "suburb": "Albury",
+      "council": "Albury City Council",
+      "cost": 228250
     },
     {
-      "suburb": "Menai",
+      "suburb": "Yarrawarrah",
       "council": "Sutherland Shire Council",
-      "cost": 386221
+      "cost": 165000
     },
     {
-      "suburb": "Menai",
-      "council": "Sutherland Shire Council",
-      "cost": 315000
+      "suburb": "Gunderman",
+      "council": "Central Coast Council",
+      "cost": 110000
     },
     {
-      "suburb": "Castle Hill",
-      "council": "The Hills Shire Council",
-      "cost": 192500
+      "suburb": "Cobar",
+      "council": "Cobar Shire Council",
+      "cost": 95262
     }
   ]
 }
