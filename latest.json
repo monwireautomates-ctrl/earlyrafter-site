@@ -1,59 +1,59 @@
 {
-  "period": "24\u201330 Nov 2026",
-  "total_pools": 56,
-  "pool_only_count": 29,
-  "pools_without_fence_in_da": 53,
+  "period": "1\u20137 Dec 2026",
+  "total_pools": 72,
+  "pool_only_count": 32,
+  "pools_without_fence_in_da": 67,
   "by_region": [
     {
       "name": "Sydney",
-      "count": 19
-    },
-    {
-      "name": "North Coast",
-      "count": 15
+      "count": 26
     },
     {
       "name": "Hunter",
-      "count": 8
+      "count": 16
+    },
+    {
+      "name": "North Coast",
+      "count": 13
     },
     {
       "name": "Regional Inland",
-      "count": 8
+      "count": 9
+    },
+    {
+      "name": "Central Coast",
+      "count": 4
     },
     {
       "name": "South Coast & Illawarra",
       "count": 4
-    },
-    {
-      "name": "Central Coast",
-      "count": 2
     }
   ],
   "top_pool_only": [
     {
-      "suburb": "Willow Vale",
-      "council": "The Council of the Municipality of Kiama",
-      "cost": 280000
+      "suburb": "Lake Cathie",
+      "council": "Port Macquarie-Hastings Council",
+      "cost": 550000
     },
     {
-      "suburb": "Albury",
-      "council": "Albury City Council",
-      "cost": 228250
+      "suburb": "Nelson Bay",
+      "council": "Port Stephens Council",
+      "cost": 162300
     },
     {
-      "suburb": "Yarrawarrah",
-      "council": "Sutherland Shire Council",
-      "cost": 165000
+      "suburb": "Banora Point",
+      "council": "Tweed Shire Council",
+      "cost": 154860
     },
     {
-      "suburb": "Gunderman",
-      "council": "Central Coast Council",
-      "cost": 110000
+      "suburb": "West Pennant Hills",
+      "council": "The Hills Shire Council",
+      "cost": 134497
     },
     {
-      "suburb": "Cobar",
-      "council": "Cobar Shire Council",
-      "cost": 95262
+      "suburb": "Kenthurst",
+      "council": "The Hills Shire Council",
+      "cost": 127573
     }
   ]
 }
