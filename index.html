@@ -315,6 +315,13 @@
           <h3>By region</h3>
           <p id="latest-regions">Sydney 47, North Coast 31, Hunter 16, Regional Inland 12, South Coast &amp; Illawarra 10, Central Coast 5</p>
 
+          <!-- Hidden until latest.json supplies real suburb counts: a
+               placeholder list here would read as this week's data. -->
+          <div id="latest-suburbs-section" hidden>
+            <h3>Top 3 suburbs this week</h3>
+            <ol id="latest-suburbs"></ol>
+          </div>
+
           <h3>Top 5 pool-only projects</h3>
           <ol id="latest-top">
             <li>Harrington Park, Camden Council: $236,060</li>
@@ -392,6 +399,20 @@
         document.getElementById("latest-regions").textContent = data.by_region
           .map(function (r) { return r.name + " " + r.count; })
           .join(", ");
+
+        // An older latest.json has no top_suburbs; leave the section hidden
+        // rather than showing numbers that aren't this week's.
+        if (Array.isArray(data.top_suburbs) && data.top_suburbs.length) {
+          var suburbs = document.getElementById("latest-suburbs");
+          suburbs.replaceChildren();
+          data.top_suburbs.forEach(function (s) {
+            var item = document.createElement("li");
+            item.textContent = s.suburb + ": " + s.count +
+              (s.count === 1 ? " new pool DA" : " new pool DAs");
+            suburbs.appendChild(item);
+          });
+          document.getElementById("latest-suburbs-section").hidden = false;
+        }
 
         var list = document.getElementById("latest-top");
         list.replaceChildren();
