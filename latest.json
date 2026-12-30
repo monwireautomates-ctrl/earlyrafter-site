@@ -21,6 +21,20 @@
       "count": 1
     }
   ],
+  "top_suburbs": [
+    {
+      "suburb": "Catherine Hill Bay",
+      "count": 1
+    },
+    {
+      "suburb": "Kioloa",
+      "count": 1
+    },
+    {
+      "suburb": "Moorong",
+      "count": 1
+    }
+  ],
   "top_pool_only": [
     {
       "suburb": "Moorong",
